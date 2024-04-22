@@ -1,0 +1,3 @@
+[submodule "genius-code-edwiersma"]
+	path = genius-code-edwiersma
+	url = https://github.com/Edwiersma/genius-code-edwiersma.git
